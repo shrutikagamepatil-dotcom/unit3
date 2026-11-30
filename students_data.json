@@ -1,0 +1,30 @@
+{
+    "1224": {
+        "identity": [
+            "1224",
+            "1208",
+            "2008 04 28"
+        ],
+        "name": "shrutika",
+        "department": "AIML",
+        "contact": {
+            "address": "abc",
+            "email": "xyz@gmail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    }
+}

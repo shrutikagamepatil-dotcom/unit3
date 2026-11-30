@@ -1,0 +1,16 @@
+SANJIVANI UNIVERSITY - STUDENT ACADEMIC REPORT
+Generated On: 2026-11-30
+Name: shrutika
+PRN: 1142 | Reg No:1234  | DOB: 2008 04 28
+Department: AIML
+Email: xyz@gmail.com
+Address: abc
+Courses, Marks & Attendance:
+  1. Python | Marks: 95/100 | Attendance: 100%
+  2. IDS | Marks: 89/100 | Attendance: 98%
+  3. Maths | Marks: 88/100 | Attendance: 99%
+Highest Mark: 95
+Lowest Mark: 88
+Average Marks: 90.67
+Final Grade: A+
+Average Attendance: 99.0%
